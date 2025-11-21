@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="eg">
+<head>
+<link rel="stylesheet"href="./style.css>
+<title>cart-HAPPY SHOPPING</title>
+</head>
+<body>
+<div class="wrapper">
+<div class="container">
+<header>
+<table width="100%"align="center"cellpadding="0"cell spacing="2">
+<tr>
+<th width="20%"><img scr="c:\Users\Desktop/cmr.png"alt="cmr LOGO"width="100"height="80"></th>
+<th colspan=4>
+<h1 style="color:black;">CMR-WORLD BEST SHOPPING MALL</h1>
+</th></tr>
+</table>
+</header>
+<nav>
+<table width="100%"align="center"cellpadding="0"cell spacing="2">
+<tbody align="center"style="font-weight:bold;font-size:18px;">
+<tr>
+<td width="20%"><hr><a hef="index.html">Home</a><hr></td>
+<td width="20%"><hr><a hef="login.html">Login</a><hr></td>
+<td width="20%"><hr><a hef="registration.html">Registration</a><hr></td>
+<td width="20%"><hr><a hef="catalog.html">Catalog</a><hr></td>
+<td width="20%"><hr><a hef="cart.html">Cart</a><hr></td>
+</tr>
+</body>
+</table>
+</nav>
+</div>
+<div class="container1">
+<div class="sidebar1"></div>
+<div class="container2">
+<main>
+<center>
+<h3>cart</h3>
+<table width="100%"align="center">
+<tbody>
+<tr>
+<th width="40%"><hr>Toys<hr></th>
+<th width="20%"><hr>Price<hr></th>
+<th width="20%"><hr>Quantity<hr></th>
+<th width="20%"><hr>Amount<hr></th>
+</tbody>
+<tbody align=center>
+<tr><td>Car</td>
+<td>Rs.2300/-</td>
+<td>2</td>
+<td>Rs.4600/-</td></tr>
+<tr><td>Bicycle</td>
+<td>Rs.3000/-</td>
+<td>1</td>
+<td>Rs.3000/-</td></tr>
+<tr><td></td>
+<td><hr><font color="blue">Total Amount:</font><hr></td>
+<td><hr>3<hr></td>
+<td><hr>Rs.7600/-<hr></td></tr>
+</tbody>
+</table>
+</center>
+</main>
+</div>
+<div class="sidebar2"></div>
+</div>
+<footer><font color="white">All cards are accepted by shopping mall</font></footer>
+</div>
+</body>
+</html> 

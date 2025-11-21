@@ -1,0 +1,47 @@
+index.html
+<!DOCTYPE html>
+<html long-"en">
+<head>
+	<meta charset="UTF-8">
+	<meta name ="viewport"content="width" device-width intial-scale=1.0>
+</head> 
+<body>
+<p>my name is_______________________</p>
+ 	<br>
+	<a href=/educvatipon.html">go to eductional </a>
+<br>
+<a href="/projects.html"> go to prpoject</a> 
+</body>
+</html>
+education.html
+<!DOCKTYPOE.html>
+<html long ="en">
+<head>
+<meta charge="UTF"-8">
+<meta name="viewport"content="widthg=device-width,intial-scale=1.0>
+<title>education</title>
+</head>
+</body>
+<p>10th std:78%
+	<br>
+	btech:77%
+	<br>
+	mtech:80%
+<br>
+</p>
+<boby>
+<html>
+<!DOCTYPE html>
+<html long ="en">
+<head>
+<meta charset="UTF-8">
+<meta name ="viewpart"content="width=device wpidth,intial-scale=1.0>
+<title>project</title>
+<p>
+1.project on JAR mechanism using cloud computping
+<br>
+2.integratiopn attestration and auto correction of servical for saas clouds 
+</p>
+</body>
+
+

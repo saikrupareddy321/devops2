@@ -1,0 +1,51 @@
+index.html:
+<!DOCTYPE html>
+<html long="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name ="viewport"content="width=device-width ,intial-scale=1.0">
+</head> 
+<body>
+	<p>my name is:---------</p>
+ 	<br>
+	<a href="/education.html">go to eduction </a>
+	<br>
+	<a href="/projects.html"> go to project</a> 
+</body>
+</html>
+education.html
+<!DOCKTYPE html>
+<html long ="en">
+<head>
+<meta charset="UTF"-8">
+<meta name="viewport"content="width=device-width,intial-scale=1.0">
+<title>education</title>
+</head>
+</body>
+	<p>10th std:78%
+		<br>
+		12th std:81%
+		<br>
+		btech:77%
+		<br>
+		mtech:80%
+		<br>
+	</p>
+</boby>
+<html>
+project.html
+<!DOCTYPE html>
+<html long ="en">
+<head>
+<meta charset="UTF-8">
+<meta name ="viewpart"content="width=device-width,intial-scale=1.0">
+<title>project</title>
+</head>
+<p>
+	1.project on JAR mechanism using cloud computping
+	<br>
+	2.integratiopn attestration and auto correction of servical for saaS clouds 
+</p>
+</body>
+</html>
+
